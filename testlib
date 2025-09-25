@@ -1,0 +1,70 @@
+local Converted = {
+_Templates = script.Parent,
+_Tab = script.Parent.main
+}
+local count = 0
+local functions = {}
+function functions:addTab(name: string)
+local clone = Converted["_Templates"].Tab:Clone()
+clone.Parent=Converted["_Tab"]
+clone.TabNameLabel.Text = name
+clone.Position = UDim2.new(0,count,0,0)
+count+=20
+return clone
+end;function functions:addButton(parent, text, scriptsource)
+local clone = Converted["_Templates"].Button:Clone()
+clone.Text = text
+clone.Name = text
+clone.Parent = parent
+clone.Visible = true
+parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+clone.Size = UDim2.new(1, 0,-0.029, 30)
+local function asdasdasd_fake_script()
+local script = Instance.new("LocalScript")
+script.Parent = clone
+clone.MouseButton1Click:Connect(function()
+loadstring(scriptsource)()
+end)
+end
+coroutine.wrap(asdasdasd_fake_script)()
+return clone
+end
+function functions:addTextbox(parent, text, scriptsource)
+local clone = Converted["_Templates"].TextBox:Clone()
+clone.Text = text
+clone.Name = text
+clone.Parent = parent
+clone.Visible = true
+parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+clone.Size = UDim2.new(1, 0,-0.029, 30)
+local function textbox_fake_script()
+local script = Instance.new("LocalScript")
+script.Parent = clone
+clone.TextBox:GetPropertyChangedSignal("Text"):Connect(function()
+loadstring(scriptsource)()
+end)
+end
+coroutine.wrap(textbox_fake_script)()
+return clone
+end
+function functions:addToggler(parent, text, scriptsource)
+local clone = Converted["_Templates"].Toggler:Clone()
+clone.Text = text
+clone.Name = text
+clone.Parent = parent
+clone.Visible = true
+parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+clone.Size = UDim2.new(1, 0,-0.029, 30)
+local function toggler_fake_script()
+local script = Instance.new("LocalScript")
+script.Parent = clone
+clone.MouseButton1Click:Connect(function()
+loadstring(scriptsource)()
+end)
+end
+coroutine.wrap(toggler_fake_script)()
+return clone
+end
+main = functions:addTab("MAIN")
+functions:addButton(main.ScrollingFrame, "Click",'print("clicked!")')
+return functions
