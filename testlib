@@ -1,70 +1,310 @@
+-- Generated using RoadToGlory's Converter v1.1 (RoadToGlory#9879)
+
+-- Instances:
+
 local Converted = {
-_Templates = script.Parent,
-_Tab = script.Parent.main
+	["_GuiMain"] = Instance.new("GuiMain");
+	["_Templates"] = Instance.new("Folder");
+	["_Toggler"] = Instance.new("TextButton");
+	["_TextButton"] = Instance.new("TextButton");
+	["_LocalScript"] = Instance.new("LocalScript");
+	["_off"] = Instance.new("Color3Value");
+	["_on"] = Instance.new("Color3Value");
+	["_Button"] = Instance.new("TextButton");
+	["_TextBox"] = Instance.new("TextButton");
+	["_TextBox1"] = Instance.new("TextBox");
+	["_LocalScript1"] = Instance.new("LocalScript");
+	["_Tab"] = Instance.new("Frame");
+	["_TabNameLabel"] = Instance.new("TextLabel");
+	["_UIStroke"] = Instance.new("UIStroke");
+	["_ImageButton"] = Instance.new("ImageButton");
+	["_UIStroke1"] = Instance.new("UIStroke");
+	["_ScrollingFrame"] = Instance.new("ScrollingFrame");
+	["_UIStroke2"] = Instance.new("UIStroke");
+	["_UIListLayout"] = Instance.new("UIListLayout");
+	["_UIDragDetector"] = Instance.new("UIDragDetector");
+	["_main"] = Instance.new("ScreenGui");
 }
-local count = 0
-local functions = {}
-function functions:addTab(name: string)
-local clone = Converted["_Templates"].Tab:Clone()
-clone.Parent=Converted["_Tab"]
-clone.TabNameLabel.Text = name
-clone.Position = UDim2.new(0,count,0,0)
-count+=20
-return clone
-end;function functions:addButton(parent, text, scriptsource)
-local clone = Converted["_Templates"].Button:Clone()
-clone.Text = text
-clone.Name = text
-clone.Parent = parent
-clone.Visible = true
-parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
-clone.Size = UDim2.new(1, 0,-0.029, 30)
-local function asdasdasd_fake_script()
-local script = Instance.new("LocalScript")
-script.Parent = clone
-clone.MouseButton1Click:Connect(function()
-loadstring(scriptsource)()
-end)
+
+-- Properties:
+
+Converted["_GuiMain"].Parent = game:GetService("CoreGui")
+
+Converted["_Templates"].Name = "Templates"
+Converted["_Templates"].Parent = Converted["_GuiMain"]
+
+Converted["_Toggler"].Font = Enum.Font.Unknown
+Converted["_Toggler"].Text = "Toggler"
+Converted["_Toggler"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Toggler"].TextScaled = true
+Converted["_Toggler"].TextSize = 14
+Converted["_Toggler"].TextWrapped = true
+Converted["_Toggler"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Toggler"].BackgroundColor3 = Color3.fromRGB(208.0000028014183, 126.00000008940697, 255)
+Converted["_Toggler"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Toggler"].BorderSizePixel = 0
+Converted["_Toggler"].Size = UDim2.new(1, 0, -0.0294117648, 30)
+Converted["_Toggler"].Visible = false
+Converted["_Toggler"].Name = "Toggler"
+Converted["_Toggler"].Parent = Converted["_Templates"]
+
+Converted["_TextButton"].Font = Enum.Font.SourceSans
+Converted["_TextButton"].RichText = true
+Converted["_TextButton"].Text = ""
+Converted["_TextButton"].TextColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextButton"].TextSize = 14
+Converted["_TextButton"].BackgroundColor3 = Color3.fromRGB(173.00000488758087, 105.00000134110451, 212.00000256299973)
+Converted["_TextButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextButton"].BorderSizePixel = 0
+Converted["_TextButton"].Position = UDim2.new(0.949999988, -5, 0, 0)
+Converted["_TextButton"].Size = UDim2.new(0.0500000007, 5, 1, 0)
+Converted["_TextButton"].Parent = Converted["_Toggler"]
+
+Converted["_off"].Value = Color3.fromRGB(173.00000488758087, 105.00000134110451, 212.00000256299973)
+Converted["_off"].Name = "off"
+Converted["_off"].Parent = Converted["_TextButton"]
+
+Converted["_on"].Value = Color3.fromRGB(232.00000137090683, 149.00000631809235, 255)
+Converted["_on"].Name = "on"
+Converted["_on"].Parent = Converted["_TextButton"]
+
+Converted["_Button"].Font = Enum.Font.Unknown
+Converted["_Button"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Button"].TextScaled = true
+Converted["_Button"].TextSize = 14
+Converted["_Button"].TextWrapped = true
+Converted["_Button"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Button"].BackgroundColor3 = Color3.fromRGB(208.0000028014183, 126.00000008940697, 255)
+Converted["_Button"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Button"].BorderSizePixel = 0
+Converted["_Button"].Size = UDim2.new(1, 0, -0.0294117648, 30)
+Converted["_Button"].Visible = false
+Converted["_Button"].Name = "Button"
+Converted["_Button"].Parent = Converted["_Templates"]
+
+Converted["_TextBox"].Font = Enum.Font.Unknown
+Converted["_TextBox"].Text = "TextBox"
+Converted["_TextBox"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextBox"].TextScaled = true
+Converted["_TextBox"].TextSize = 14
+Converted["_TextBox"].TextWrapped = true
+Converted["_TextBox"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_TextBox"].BackgroundColor3 = Color3.fromRGB(208.0000028014183, 126.00000008940697, 255)
+Converted["_TextBox"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextBox"].BorderSizePixel = 0
+Converted["_TextBox"].Size = UDim2.new(1, 0, -0.0294117648, 30)
+Converted["_TextBox"].Visible = false
+Converted["_TextBox"].Name = "TextBox"
+Converted["_TextBox"].Parent = Converted["_Templates"]
+
+Converted["_TextBox1"].Font = Enum.Font.SourceSansBold
+Converted["_TextBox1"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextBox1"].Text = ""
+Converted["_TextBox1"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextBox1"].TextScaled = true
+Converted["_TextBox1"].TextSize = 14
+Converted["_TextBox1"].TextWrapped = true
+Converted["_TextBox1"].BackgroundColor3 = Color3.fromRGB(173.00000488758087, 105.00000134110451, 212.00000256299973)
+Converted["_TextBox1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextBox1"].BorderSizePixel = 0
+Converted["_TextBox1"].Position = UDim2.new(0.670000017, 0, 0, 0)
+Converted["_TextBox1"].Size = UDim2.new(0.330000043, 0, 1, 0)
+Converted["_TextBox1"].Parent = Converted["_TextBox"]
+
+Converted["_Tab"].BackgroundColor3 = Color3.fromRGB(185.00000417232513, 73.00000324845314, 255)
+Converted["_Tab"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Tab"].BorderSizePixel = 0
+Converted["_Tab"].Position = UDim2.new(0, 203, 0, 0)
+Converted["_Tab"].Size = UDim2.new(0, 100, 0, 20)
+Converted["_Tab"].Name = "Tab"
+Converted["_Tab"].Parent = Converted["_Templates"]
+
+Converted["_TabNameLabel"].Font = Enum.Font.Unknown
+Converted["_TabNameLabel"].Text = "ESP"
+Converted["_TabNameLabel"].TextColor3 = Color3.fromRGB(40.00000141561031, 22.000000588595867, 53.00000064074993)
+Converted["_TabNameLabel"].TextScaled = true
+Converted["_TabNameLabel"].TextSize = 14
+Converted["_TabNameLabel"].TextWrapped = true
+Converted["_TabNameLabel"].TextYAlignment = Enum.TextYAlignment.Top
+Converted["_TabNameLabel"].BackgroundColor3 = Color3.fromRGB(40.00000141561031, 22.000000588595867, 53.00000064074993)
+Converted["_TabNameLabel"].BackgroundTransparency = 1
+Converted["_TabNameLabel"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TabNameLabel"].BorderSizePixel = 0
+Converted["_TabNameLabel"].Position = UDim2.new(-1.90734859e-08, 0, 0, 0)
+Converted["_TabNameLabel"].Size = UDim2.new(0.529999971, 0, 1, 0)
+Converted["_TabNameLabel"].Name = "TabNameLabel"
+Converted["_TabNameLabel"].Parent = Converted["_Tab"]
+
+Converted["_UIStroke"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke"].Thickness = 4
+Converted["_UIStroke"].Parent = Converted["_TabNameLabel"]
+
+Converted["_ImageButton"].Image = "rbxassetid://119470080986376"
+Converted["_ImageButton"].ImageContent = Content
+Converted["_ImageButton"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_ImageButton"].BackgroundTransparency = 1
+Converted["_ImageButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_ImageButton"].BorderSizePixel = 0
+Converted["_ImageButton"].Position = UDim2.new(0.779999971, 0, 0, 0)
+Converted["_ImageButton"].Size = UDim2.new(0.219999999, 0, 1, 0)
+Converted["_ImageButton"].Parent = Converted["_Tab"]
+
+Converted["_UIStroke1"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke1"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke1"].LineJoinMode = Enum.LineJoinMode.Miter
+Converted["_UIStroke1"].Thickness = 4
+Converted["_UIStroke1"].Parent = Converted["_Tab"]
+
+Converted["_ScrollingFrame"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_ScrollingFrame"].Active = true
+Converted["_ScrollingFrame"].BackgroundColor3 = Color3.fromRGB(84.00000259280205, 33.00000183284283, 117.00000822544098)
+Converted["_ScrollingFrame"].BackgroundTransparency = 1
+Converted["_ScrollingFrame"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_ScrollingFrame"].BorderSizePixel = 0
+Converted["_ScrollingFrame"].Position = UDim2.new(0, 0, 1, 0)
+Converted["_ScrollingFrame"].Size = UDim2.new(0, 100, 0, 83)
+Converted["_ScrollingFrame"].Parent = Converted["_Tab"]
+
+Converted["_UIStroke2"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke2"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke2"].LineJoinMode = Enum.LineJoinMode.Miter
+Converted["_UIStroke2"].Thickness = 4
+Converted["_UIStroke2"].Parent = Converted["_ScrollingFrame"]
+
+Converted["_UIListLayout"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIListLayout"].Parent = Converted["_ScrollingFrame"]
+
+Converted["_UIDragDetector"].DragUDim2 = UDim2.new(0, -5, 0, 0)
+Converted["_UIDragDetector"].Parent = Converted["_Tab"]
+
+Converted["_main"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Converted["_main"].Name = "main"
+Converted["_main"].Parent = Converted["_Templates"]
+
+-- Fake Module Scripts:
+
+local fake_module_scripts = {}
+
+
+-- Fake Local Scripts:
+
+local function CEIXTBM_fake_script() -- Fake Script: StarterGui.GuiMain.Templates.Toggler.TextButton.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_TextButton"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local state = true -- starts "on"
+	
+	local button = script.Parent
+	local onColor = button.on.Value
+	local offColor = button.off.Value
+	
+	local function toggle()
+		if state then
+			button.BackgroundColor3 = onColor
+		else
+			button.BackgroundColor3 = offColor
+		end
+		state = not state
+	end
+	
+	button.MouseButton1Click:Connect(toggle)
+	button.Parent.MouseButton1Click:Connect(toggle) -- optional if you want the parent clickable too
+	
 end
-coroutine.wrap(asdasdasd_fake_script)()
-return clone
+local function IVWSS_fake_script() -- Fake Script: StarterGui.GuiMain.Templates.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_Templates"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local Converted = {
+	_Templates = script.Parent,
+	_Tab = script.Parent.main
+	}
+	local count = 0
+	local functions = {}
+	function functions:addTab(name: string)
+	local clone = Converted["_Templates"].Tab:Clone()
+	clone.Parent=Converted["_Tab"]
+	clone.TabNameLabel.Text = name
+	clone.Position = UDim2.new(0,count,0,0)
+	count+=20
+	return clone
+	end;function functions:addButton(parent, text, scriptsource)
+	local clone = Converted["_Templates"].Button:Clone()
+	clone.Text = text
+	clone.Name = text
+	clone.Parent = parent
+	clone.Visible = true
+	parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+	clone.Size = UDim2.new(1, 0,-0.029, 30)
+	local function asdasdasd_fake_script()
+	local script = Instance.new("LocalScript")
+	script.Parent = clone
+	clone.MouseButton1Click:Connect(function()
+	loadstring(scriptsource)()
+	end)
+	end
+	coroutine.wrap(asdasdasd_fake_script)()
+	return clone
+	end
+	function functions:addTextbox(parent, text, scriptsource)
+	local clone = Converted["_Templates"].TextBox:Clone()
+	clone.Text = text
+	clone.Name = text
+	clone.Parent = parent
+	clone.Visible = true
+	parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+	clone.Size = UDim2.new(1, 0,-0.029, 30)
+	local function textbox_fake_script()
+	local script = Instance.new("LocalScript")
+	script.Parent = clone
+	clone.TextBox:GetPropertyChangedSignal("Text"):Connect(function()
+	loadstring(scriptsource)()
+	end)
+	end
+	coroutine.wrap(textbox_fake_script)()
+	return clone
+	end
+	function functions:addToggler(parent, text, scriptsource)
+	local clone = Converted["_Templates"].Toggler:Clone()
+	clone.Text = text
+	clone.Name = text
+	clone.Parent = parent
+	clone.Visible = true
+	parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
+	clone.Size = UDim2.new(1, 0,-0.029, 30)
+	local function toggler_fake_script()
+	local script = Instance.new("LocalScript")
+	script.Parent = clone
+	clone.MouseButton1Click:Connect(function()
+	loadstring(scriptsource)()
+	end)
+	end
+	coroutine.wrap(toggler_fake_script)()
+	return clone
+	end
+	main = functions:addTab("MAIN")
+	functions:addButton(main.ScrollingFrame, "Click",'print("clicked!")')
+	return functions
+	
 end
-function functions:addTextbox(parent, text, scriptsource)
-local clone = Converted["_Templates"].TextBox:Clone()
-clone.Text = text
-clone.Name = text
-clone.Parent = parent
-clone.Visible = true
-parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
-clone.Size = UDim2.new(1, 0,-0.029, 30)
-local function textbox_fake_script()
-local script = Instance.new("LocalScript")
-script.Parent = clone
-clone.TextBox:GetPropertyChangedSignal("Text"):Connect(function()
-loadstring(scriptsource)()
-end)
-end
-coroutine.wrap(textbox_fake_script)()
-return clone
-end
-function functions:addToggler(parent, text, scriptsource)
-local clone = Converted["_Templates"].Toggler:Clone()
-clone.Text = text
-clone.Name = text
-clone.Parent = parent
-clone.Visible = true
-parent.Size = UDim2.new(parent.Size.X.Scale,parent.Size.X.Offset,parent.Size.Y.Scale,(parent.Size.Y.Offset+24))
-clone.Size = UDim2.new(1, 0,-0.029, 30)
-local function toggler_fake_script()
-local script = Instance.new("LocalScript")
-script.Parent = clone
-clone.MouseButton1Click:Connect(function()
-loadstring(scriptsource)()
-end)
-end
-coroutine.wrap(toggler_fake_script)()
-return clone
-end
-main = functions:addTab("MAIN")
-functions:addButton(main.ScrollingFrame, "Click",'print("clicked!")')
-return functions
+
+coroutine.wrap(CEIXTBM_fake_script)()
+coroutine.wrap(IVWSS_fake_script)()
